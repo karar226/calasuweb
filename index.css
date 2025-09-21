@@ -1,0 +1,125 @@
+
+:root {
+
+--pramer:rgba(34, 48, 119, 0.425);
+--secondlay:black;
+--sda:left;
+}
+
+#clo{
+
+   text-decoration: solid;
+   font-style: italic;
+   padding:5px;
+   width: 30%;
+   background-color: rgb(10, 21, 146);
+   
+   
+}
+
+
+body
+{
+    text-align:left;
+           background-color: white;
+          color: #61bd28;
+        
+
+
+}
+.calc {
+       background-color:darkcyan;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       justify-self: center;
+       height: 84vh;
+       margin: 10px;
+       border: 20px rgba(11, 107, 148, 0.7) solid;
+       border-radius: 15%;
+    animation-name: calc;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+
+}
+@keyframes calc{
+10%{
+border-color:teal(64, 64, 194);
+
+}
+50%{
+    border-color: brown;
+}
+70%{
+    border-color: rgba(0, 0, 255, 0.441);
+}
+ 100%{
+    border-color: rgba(221, 48, 48, 0.623);
+ }
+}
+
+#scr{
+    resize: none;
+   padding: 10px;
+   border: 20px solid rgba(201, 63, 63, 0.822);
+   background-color: white;
+   color:black;
+   height: 8vh;
+   width: 30vh;
+   border-radius: 15%;
+   font-style: italic;
+   font-size:xx-large;
+animation-name: scr;
+animation-duration: 2s;
+animation-iteration-count: infinite;
+}
+@keyframes scr{
+
+25%{
+    border-right-color:cadetblue ;
+    
+}
+50%{
+    border-bottom-color:cadetblue;
+}
+75%{
+    border-top-color:darkblue;
+}
+100%{
+    border-left-color:darkblue;
+}
+
+}
+.number {
+
+         display: grid;
+                grid-template-columns: auto auto  auto;
+               font-style:oblique;
+           
+               height: 59%;
+                           width: 100%;
+                           border-radius: 10%;
+                   background-color:rgba(255, 255, 255, 0.147) ;
+                
+}
+
+button {
+    background-color: var(--pramer);
+    padding: 10px;
+border-radius: 20%;
+font-size:x-large;
+}
+
+button:hover {
+
+    background-color: rgba(52, 9, 9, 0.373);
+    
+}
+#k{
+
+    background-color:brown ;
+    color: black;
+    font-size: xx-large;
+    font-style:italic;
+
+}
